@@ -1,6 +1,6 @@
 # FReader
 
-FReader is a reading app for ebooks, comics, PDFs, and audiobooks.
+Local-first reader for ebooks, comics, manga, and audiobooks — EPUB, MOBI, PDF, CBZ, MP3, M4A, WAV, OGG, FLAC with MangaDex browsing. No account, no server.
 
 ## Project
 
